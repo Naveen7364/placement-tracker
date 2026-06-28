@@ -16,6 +16,7 @@ Placement Tracker is a web-based application designed to simplify and manage stu
 🔹 SQLite  
 
 ## 📂 Project Structure
+```bash
 placement_tracker/
 │
 ├── templates/
@@ -25,8 +26,9 @@ placement_tracker/
 │   └── edit.html
 │
 ├── app.py
-└── placement.db
-
+├── placement.db
+└── README.md
+```
 ## 🚀 Future Improvements
 🔹 Better UI Design  
 🔹 Search & Filter Options  
