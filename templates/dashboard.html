@@ -33,21 +33,21 @@
         <div class="col-md-4">
             <div class="card summary-card bg-1 shadow p-3 text-center">
                 <h6>Total Students</h6>
-                <h3>{{ students|length }}</h3>
+                <h3>{{ total_students }}</h3>
             </div>
         </div>
 
         <div class="col-md-4">
             <div class="card summary-card bg-2 shadow p-3 text-center">
                 <h6>Ready Students</h6>
-                <h3>{{ students | selectattr(6, "equalto", "Ready") | list | length }}</h3>
+                <h3>{{ ready_count }}</h3>
             </div>
         </div>
 
         <div class="col-md-4">
             <div class="card summary-card bg-3 shadow p-3 text-center">
                 <h6>Needs Improvement</h6>
-                <h3>{{ students | selectattr(6, "equalto", "Needs Improvement") | list | length }}</h3>
+                <h3>{{ needs_improvement_count }}</h3>
             </div>
         </div>
 

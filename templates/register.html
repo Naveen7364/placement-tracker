@@ -19,24 +19,28 @@
 
         <form method="POST">
 
+            {% if error %}
+                <div class="alert alert-danger">{{ error }}</div>
+            {% endif %}
+
             <div class="mb-3">
                 <label class="form-label">Student Name</label>
-                <input type="text" name="name" class="form-control form-control-lg" required>
+                <input type="text" name="name" class="form-control form-control-lg" value="{{ form_data.name }}" required>
             </div>
 
             <div class="mb-3">
                 <label class="form-label">Email</label>
-                <input type="email" name="email" class="form-control form-control-lg" required>
+                <input type="email" name="email" class="form-control form-control-lg" value="{{ form_data.email }}" required>
             </div>
 
             <div class="mb-3">
                 <label class="form-label">DSA Problems Solved</label>
-                <input type="number" name="dsa" class="form-control form-control-lg" required>
+                <input type="number" name="dsa" class="form-control form-control-lg" value="{{ form_data.dsa }}" min="0" max="300" required>
             </div>
 
             <div class="mb-3">
                 <label class="form-label">Mock Interview Score</label>
-                <input type="number" name="mock" class="form-control form-control-lg" required>
+                <input type="number" name="mock" class="form-control form-control-lg" value="{{ form_data.mock }}" min="0" max="100" required>
             </div>
 
             <button type="submit" class="btn btn-primary btn-lg w-100 mt-3">
